@@ -1,2 +1,35 @@
-# Projeto-grupo10-futebol_Brasileiro
-Trabalho em grupo valendo a nota da 3º - Data Science 
+# Pipeline de Dados: Brasileirão (Grupo 10)
+
+Disciplina de Data Science, Turma B, UniEVANGÉLICA. Prof. Willian.
+
+## Tema e pergunta-guia
+
+Campeonato Brasileiro Série A (2003-2024).
+Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações ganham jogo?
+
+## Integrantes
+
+Eduarda Fernandes Pires - 2310912
+Erick Nepomuceno Ribeiro Silva - 2310817
+Gabriel Francisco Vaz Azevedo - 2313079
+Kalleb Claudino de Souza - 2312735
+Karllos Eduardo Gomes Silva - 2320573
+Igor Samuel Candido de Souza - 2310951
+
+## Fontes
+| Fonte | Link | Coleta | Formato |
+|---|---|---|---|
+| Partidas (principal) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-full.csv | 03/12/2026 | CSV |
+| Estatísticas por clube e partida | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-estatisticas-full.csv | 03/12/2026 | CSV |
+| Gols | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-gols.csv | 03/12/2026 | CSV |
+| Clubes e estádios (Wikipédia) | https://pt.wikipedia.org/wiki/Lista_de_est%C3%A1dios_de_futebol_do_Brasil | 03/12/2026 | HTML (read_html) |
+
+## Como rodar
+
+1. Baixe ou clone este repositório.
+2. Instale as bibliotecas:
+   ```
+   pip install -r requirements.txt
+   ```
+3. Abra `notebooks/01_extracao_integracao.ipynb` no Jupyter ou no Google Colab.
+4. Rode tudo do início ao fim: **Kernel → Restart & Run All** (no Colab: **Runtime → Restart and run all**).
