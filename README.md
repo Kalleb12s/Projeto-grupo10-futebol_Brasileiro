@@ -9,12 +9,12 @@ Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações gan
 
 ## Integrantes
 
-Eduarda Fernandes Pires - 2310912
-Erick Nepomuceno Ribeiro Silva - 2310817
-Gabriel Francisco Vaz Azevedo - 2313079
-Kalleb Claudino de Souza - 2312735
-Karllos Eduardo Gomes Silva - 2320573
-Igor Samuel Candido de Souza - 2310951
+- Eduarda Fernandes Pires - 2310912
+- Erick Nepomuceno Ribeiro Silva - 2310817
+- Gabriel Francisco Vaz Azevedo - 2313079
+- Kalleb Claudino de Souza - 2312735
+- Karllos Eduardo Gomes Silva - 2320573
+- Igor Samuel Candido de Souza - 2310951
 
 ## Fontes
 | Fonte | Link | Coleta | Formato |
