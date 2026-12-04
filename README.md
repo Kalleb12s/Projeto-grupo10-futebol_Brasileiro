@@ -22,7 +22,7 @@ Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações gan
 | Partidas (principal) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-full.csv | 03/12/2026 | CSV |
 | Estatísticas por clube e partida | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-estatisticas-full.csv | 03/12/2026 | CSV |
 | Gols | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-gols.csv | 03/12/2026 | CSV |
-| Clubes e estádios (Wikipédia) | https://pt.wikipedia.org/wiki/Lista_de_est%C3%A1dios_de_futebol_do_Brasil | 03/12/2026 | HTML (read_html) |
+| Estádios do Brasil (Wikipédia) | https://pt.wikipedia.org/wiki/Lista_de_est%C3%A1dios_de_futebol_do_Brasil | 03/12/2026 | HTML (read_html) |
 
 ## Como rodar
 
