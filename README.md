@@ -17,12 +17,12 @@ Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações gan
 - Igor Samuel Candido de Souza - 2310951
 
 ## Fontes
-| Fonte | Link | Coleta | Formato |
-|---|---|---|---|
-| Partidas (principal) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-full.csv | 03/12/2026 | CSV |
-| Estatísticas por clube e partida | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-estatisticas-full.csv | 03/12/2026 | CSV |
-| Gols | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-gols.csv | 03/12/2026 | CSV |
-| Estádios do Brasil (Wikipédia) | https://pt.wikipedia.org/wiki/Lista_de_est%C3%A1dios_de_futebol_do_Brasil | 03/12/2026 | HTML (read_html) |
+| Fonte | Publicador | Link | Coleta | Formato |
+|---|---|---|---|---|
+| Partidas (principal) | adaoduque (GitHub) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-full.csv | 03/12/2026 | CSV |
+| Estatísticas por clube e partida | adaoduque (GitHub) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-estatisticas-full.csv | 03/12/2026 | CSV |
+| Gols | adaoduque (GitHub) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-gols.csv | 03/12/2026 | CSV |
+| Estádios do Brasil (Wikipédia) | Wikipédia | https://pt.wikipedia.org/wiki/Lista_de_est%C3%A1dios_de_futebol_do_Brasil | 03/12/2026 | HTML (read_html) |
 
 ## Como rodar
 
