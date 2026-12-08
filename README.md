@@ -27,9 +27,12 @@ Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações gan
 ## Como rodar
 
 1. Baixe ou clone este repositório.
-2. Instale as bibliotecas:
-   ```
+2. Instale as bibliotecas necessárias:
+   ```bash
    pip install -r requirements.txt
    ```
-3. Abra `notebooks/01_extracao_integracao.ipynb` no Jupyter ou no Google Colab.
-4. Rode tudo do início ao fim: **Kernel → Restart & Run All** (no Colab: **Runtime → Restart and run all**).
+3. Abra os notebooks na pasta `notebooks/` utilizando o Jupyter Notebook ou Google Colab.
+4. Execute os notebooks na seguinte ordem:
+   - `01_extracao_integracao.ipynb`: realiza a extração, limpeza e integração dos dados, gerando os arquivos tratados.
+   - `02_etl_sql.ipynb`: carrega os dados tratados no banco SQLite (`dados/projeto.db`) e executa as consultas SQL.
+5. Execute todas as células de cada notebook, do início ao fim, respeitando a ordem de execução.
