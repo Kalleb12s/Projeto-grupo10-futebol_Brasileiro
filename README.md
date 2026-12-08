@@ -28,11 +28,51 @@ Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações gan
 
 1. Baixe ou clone este repositório.
 2. Instale as bibliotecas necessárias:
+
    ```bash
    pip install -r requirements.txt
    ```
-3. Abra os notebooks na pasta `notebooks/` utilizando o Jupyter Notebook ou Google Colab.
+
+3. Abra os notebooks na pasta `notebooks/`, utilizando Jupyter Notebook ou Google Colab.
 4. Execute os notebooks na seguinte ordem:
-   - `01_extracao_integracao.ipynb`: realiza a extração, limpeza e integração dos dados, gerando os arquivos tratados.
-   - `02_etl_sql.ipynb`: carrega os dados tratados no banco SQLite (`dados/projeto.db`) e executa as consultas SQL.
-5. Execute todas as células de cada notebook, do início ao fim, respeitando a ordem de execução.
+
+   - `01_extracao_integracao.ipynb` – extração, limpeza e integração das bases de dados.
+   - `02_etl_sql.ipynb` – criação do banco SQLite, estruturação das tabelas, execução das consultas SQL e validação da VIEW.
+   - `03_eda_visualizacao.ipynb` – análise exploratória dos dados, elaboração de hipóteses, geração de indicadores e visualizações.
+
+5. Execute todas as células de cada notebook, do início ao fim, respeitando a sequência indicada.
+
+**Observação:** os arquivos gerados durante as etapas são armazenados nas pastas `dados/` e `figuras/`, conforme o processamento realizado.
+
+
+## Estrutura do projeto
+
+```text
+Projeto-grupo10-futebol_Brasileiro/
+│
+├── dados/
+│   ├── brutos/       # Bases originais
+│   ├── tratados/     # Bases limpas e integradas
+│   └── projeto.db    # Banco de dados SQLite
+│
+├── docs/             # Documentação do projeto
+│
+├── figuras/          # Gráficos exportados em PNG
+│
+├── notebooks/
+│   ├── 01_extracao_integracao.ipynb
+│   ├── 02_etl_sql.ipynb
+│   └── 03_eda_visualizacao.ipynb
+│
+├── sql/
+│   └── consultas.sql
+│
+├── README.md
+└── requirements.txt
+```
+
+## Etapas do projeto
+
+- **CP1:** Extração, limpeza e integração das fontes de dados.
+- **CP2:** Estruturação do banco de dados, consultas SQL e validação dos resultados.
+- **CP3:** Análise exploratória, perguntas analíticas, hipóteses e visualizações preliminares.
