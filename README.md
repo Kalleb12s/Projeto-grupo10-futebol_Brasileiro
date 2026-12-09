@@ -12,7 +12,7 @@ O projeto utiliza dados históricos do Campeonato Brasileiro Série A, abrangend
 
 > O mandante ainda tem vantagem? Posse de bola e finalizações ganham jogo?
 
-A investigação busca identificar padrões nos resultados das partidas, avaliar a influência do mando de campo e analisar a relação entre indicadores de desempenho, como posse de bola e finalizações, e os resultados obtidos pelos clubes.
+O estudo busca identificar padrões nos resultados das partidas e avaliar a influência do mando de campo. Também investiga como a posse de bola e o número de finalizações, entre outros indicadores de desempenho, se relacionam com as vitórias, os empates e as derrotas dos clubes.
 
 ## Integrantes
 
