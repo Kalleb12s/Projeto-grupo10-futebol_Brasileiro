@@ -115,6 +115,7 @@ ORDER BY
     END;
 
 
+
 -- Q8
 SELECT
     CASE
@@ -126,12 +127,15 @@ SELECT
     ROUND(AVG(chutes), 2) AS media_chutes,
     ROUND(AVG(chutes_no_alvo), 2) AS media_chutes_no_alvo,
     ROUND(
-        100.0 * SUM(chutes_no_alvo) /
-        NULLIF(SUM(chutes), 0), 2
+        AVG(
+            100.0 * chutes_no_alvo /
+            NULLIF(chutes, 0)
+        ), 2
     ) AS precisao_finalizacoes_pct
 FROM fato_clube_partida
 WHERE chutes IS NOT NULL
   AND chutes_no_alvo IS NOT NULL
+  AND chutes > 0
 GROUP BY resultado
 ORDER BY
     CASE resultado
