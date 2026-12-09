@@ -1,49 +1,82 @@
 # Pipeline de Dados: Brasileirão (Grupo 10)
 
-Disciplina de Data Science, Turma B, UniEVANGÉLICA. Prof. Willian.
+Projeto acadêmico desenvolvido na disciplina de **Data Science – Turma B**, da UniEVANGÉLICA, sob orientação do Prof. Willian.
+
+O projeto utiliza dados históricos do Campeonato Brasileiro Série A, abrangendo o período de **2003 a 2024**, para investigar fatores associados aos resultados das partidas.
 
 ## Tema e pergunta-guia
 
-Campeonato Brasileiro Série A (2003-2024).
-Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações ganham jogo?
+**Tema:** Campeonato Brasileiro Série A (2003–2024).
+
+**Pergunta central:**
+
+> O mandante ainda tem vantagem? Posse de bola e finalizações ganham jogo?
+
+A investigação busca identificar padrões nos resultados das partidas, avaliar a influência do mando de campo e analisar a relação entre indicadores de desempenho, como posse de bola e finalizações, e os resultados obtidos pelos clubes.
 
 ## Integrantes
 
-- Eduarda Fernandes Pires - 2310912
-- Erick Nepomuceno Ribeiro Silva - 2310817
-- Gabriel Francisco Vaz Azevedo - 2313079
-- Kalleb Claudino de Souza - 2312735
-- Karllos Eduardo Gomes Silva - 2320573
-- Igor Samuel Candido de Souza - 2310951
+- Eduarda Fernandes Pires – 2310912
+- Erick Nepomuceno Ribeiro Silva – 2310817
+- Gabriel Francisco Vaz Azevedo – 2313079
+- Kalleb Claudino de Souza – 2312735
+- Karllos Eduardo Gomes Silva – 2320573
+- Igor Samuel Candido de Souza – 2310951
 
-## Fontes
-| Fonte | Publicador | Link | Coleta | Formato |
-|---|---|---|---|---|
-| Partidas (principal) | adaoduque (GitHub) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-full.csv | 03/12/2026 | CSV |
-| Estatísticas por clube e partida | adaoduque (GitHub) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-estatisticas-full.csv | 03/12/2026 | CSV |
-| Gols | adaoduque (GitHub) | https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-gols.csv | 03/12/2026 | CSV |
-| Estádios do Brasil (Wikipédia) | Wikipédia | https://pt.wikipedia.org/wiki/Lista_de_est%C3%A1dios_de_futebol_do_Brasil | 03/12/2026 | HTML (read_html) |
+## Fontes de dados
 
-## Como rodar
+| Fonte | Publicador | Formato |
+|---|---|---|
+| [Partidas do Brasileirão](https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-full.csv) | adaoduque – GitHub | CSV |
+| [Estatísticas por clube e partida](https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-estatisticas-full.csv) | adaoduque – GitHub | CSV |
+| [Gols das partidas](https://github.com/adaoduque/Brasileirao_Dataset/blob/master/campeonato-brasileiro-gols.csv) | adaoduque – GitHub | CSV |
+| [Lista de estádios de futebol do Brasil](https://pt.wikipedia.org/wiki/Lista_de_est%C3%A1dios_de_futebol_do_Brasil) | Wikipédia | HTML |
 
-1. Baixe ou clone este repositório.
-2. Instale as bibliotecas necessárias:
+## Etapas do projeto
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+### CP1 – Extração, limpeza e integração
 
-3. Abra os notebooks na pasta `notebooks/`, utilizando Jupyter Notebook ou Google Colab.
-4. Execute os notebooks na seguinte ordem:
+- Coleta das fontes de dados públicas.
+- Inspeção e tratamento das bases.
+- Padronização de informações e categorias.
+- Integração dos dados de partidas, estatísticas, gols e estádios.
+- Geração das bases tratadas para as etapas seguintes.
 
-   - `01_extracao_integracao.ipynb` – extração, limpeza e integração das bases de dados.
-   - `02_etl_sql.ipynb` – criação do banco SQLite, estruturação das tabelas, execução das consultas SQL e validação da VIEW.
-   - `03_eda_visualizacao.ipynb` – análise exploratória dos dados, elaboração de hipóteses, geração de indicadores e visualizações.
+### CP2 – ETL e banco de dados SQL
 
-5. Execute todas as células de cada notebook, do início ao fim, respeitando a sequência indicada.
+- Estruturação do banco de dados SQLite.
+- Modelagem das tabelas de fatos e dimensão.
+- Criação e execução de consultas SQL analíticas.
+- Desenvolvimento da VIEW `vw_analise_partidas`.
+- Validação dos resultados das consultas SQL com análises em Python/Pandas.
 
-**Observação:** os arquivos gerados durante as etapas são armazenados nas pastas `dados/` e `figuras/`, conforme o processamento realizado.
+### CP3 – Análise exploratória e visualização
 
+- Definição das perguntas analíticas e hipóteses.
+- Análise do desempenho dos mandantes e visitantes.
+- Investigação da relação entre posse de bola, finalizações e resultados.
+- Comparação dos dados antes e depois do tratamento.
+- Construção de indicadores e visualizações exploratórias.
+- Desenvolvimento de um dashboard consolidado para apresentação dos resultados.
+
+## Visualizações
+
+O projeto contempla diferentes tipos de visualização para explorar os dados e comunicar os principais padrões identificados.
+
+| Arquivo | Análise |
+|---|---|
+| `00_antes_depois_arenas.png` | Comparação antes e depois da padronização das arenas |
+| `01_resultado_mando.png` | Resultados conforme o mando de campo |
+| `02_posse_por_resultado.png` | Posse de bola por resultado da partida |
+| `03_chutes_no_alvo_por_resultado.png` | Finalizações no alvo por resultado |
+| `04_media_gols_temporada.png` | Média de gols por temporada |
+| `05_dispersao_posse_pontos.png` | Relação entre posse de bola e pontos |
+| `06_boxplot_eficiencia.png` | Distribuição da eficiência das finalizações |
+| `07_histograma_gols.png` | Distribuição da quantidade de gols |
+| `08_mapa_calor_correlacoes.png` | Correlações entre variáveis numéricas |
+| `09_dashboard_final.png` | Painel consolidado de indicadores e análises |
+
+As imagens estão disponíveis na pasta [`figuras/`](figuras/).
 
 ## Estrutura do projeto
 
@@ -51,18 +84,29 @@ Pergunta-guia: o mandante ainda tem vantagem? Posse de bola e finalizações gan
 Projeto-grupo10-futebol_Brasileiro/
 │
 ├── dados/
-│   ├── brutos/       # Bases originais
-│   ├── tratados/     # Bases limpas e integradas
-│   └── projeto.db    # Banco de dados SQLite
+│   ├── brutos/
+│   ├── tratados/
+│   └── projeto.db
 │
-├── docs/             # Documentação do projeto
+├── docs/
+│   └── Documentação do projeto
 │
-├── figuras/          # Gráficos exportados em PNG
+├── figuras/
+│   ├── 00_antes_depois_arenas.png
+│   ├── 01_resultado_mando.png
+│   ├── 02_posse_por_resultado.png
+│   ├── 03_chutes_no_alvo_por_resultado.png
+│   ├── 04_media_gols_temporada.png
+│   ├── 05_dispersao_posse_pontos.png
+│   ├── 06_boxplot_eficiencia.png
+│   ├── 07_histograma_gols.png
+│   ├── 08_mapa_calor_correlacoes.png
+│   └── 09_dashboard_final.png
 │
 ├── notebooks/
 │   ├── 01_extracao_integracao.ipynb
 │   ├── 02_etl_sql.ipynb
-│   └── 03_eda_visualizacao.ipynb
+│   └── 03_eda_visualizacao_FINAL.ipynb
 │
 ├── sql/
 │   └── consultas.sql
@@ -71,8 +115,57 @@ Projeto-grupo10-futebol_Brasileiro/
 └── requirements.txt
 ```
 
-## Etapas do projeto
+## Como executar o projeto
 
-- **CP1:** Extração, limpeza e integração das fontes de dados.
-- **CP2:** Estruturação do banco de dados, consultas SQL e validação dos resultados.
-- **CP3:** Análise exploratória, perguntas analíticas, hipóteses e visualizações preliminares.
+### 1. Obter o repositório
+
+Clone o repositório:
+
+```bash
+git clone https://github.com/Kalleb12s/Projeto-grupo10-futebol_Brasileiro.git
+```
+
+Ou faça o download dos arquivos diretamente pelo GitHub.
+
+### 2. Instalar as dependências
+
+No terminal, dentro da pasta do projeto, execute:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Executar os notebooks
+
+Abra os arquivos utilizando Jupyter Notebook ou Google Colab e execute as etapas na seguinte ordem:
+
+1. **`01_extracao_integracao.ipynb`** – extração, limpeza, tratamento e integração das bases de dados.
+2. **`02_etl_sql.ipynb`** – estruturação do banco SQLite, criação das tabelas, execução das consultas SQL e validação dos resultados.
+3. **`03_eda_visualizacao_FINAL.ipynb`** – análise exploratória, investigação das hipóteses, geração de indicadores e visualizações.
+
+Execute todas as células de cada notebook, respeitando a sequência indicada.
+
+Os arquivos processados e as visualizações geradas são armazenados nas pastas `dados/` e `figuras/`.
+
+## Tecnologias e ferramentas
+
+- **Python:** linguagem utilizada no processamento e análise dos dados.
+- **Pandas:** manipulação, limpeza e integração das bases.
+- **SQLite:** armazenamento estruturado e consultas relacionais.
+- **SQL:** consultas e extração de indicadores analíticos.
+- **Matplotlib e Seaborn:** geração de visualizações.
+- **Jupyter Notebook / Google Colab:** ambiente de desenvolvimento e execução.
+- **Git e GitHub:** versionamento e documentação do projeto.
+
+## Objetivo final
+
+Transformar dados históricos do Campeonato Brasileiro em informações analíticas que permitam compreender padrões de desempenho e investigar a influência do mando de campo, da posse de bola e das finalizações nos resultados das partidas.
+
+O projeto busca apresentar conclusões fundamentadas nos dados, reconhecendo as limitações das bases utilizadas e evitando interpretar associações estatísticas como relações necessariamente causais.
+
+---
+
+**Disciplina:** Data Science – Turma B  
+**Instituição:** UniEVANGÉLICA  
+**Professor:** Willian  
+**Grupo:** 10
