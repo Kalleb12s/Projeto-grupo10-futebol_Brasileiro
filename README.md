@@ -157,6 +157,10 @@ Os arquivos processados e as visualizações geradas são armazenados nas pastas
 - **Jupyter Notebook / Google Colab:** ambiente de desenvolvimento e execução.
 - **Git e GitHub:** versionamento e documentação do projeto.
 
+## Pitch do projeto
+
+Limpamos e integramos os dados do Brasileirão Série A para investigar como o mando de campo, a posse de bola e as finalizações se relacionam com os resultados das partidas. [Assista ao pitch do Grupo 10 no YouTube](https://youtu.be/KsZTmGIoEGg).
+
 ## Objetivo final
 
 Transformar dados históricos do Campeonato Brasileiro em informações analíticas que permitam compreender padrões de desempenho e investigar a influência do mando de campo, da posse de bola e das finalizações nos resultados das partidas.
