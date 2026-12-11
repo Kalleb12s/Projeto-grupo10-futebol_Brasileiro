@@ -164,9 +164,9 @@ Limpamos e integramos os dados do Brasileirão Série A para investigar como o m
 
 ## Objetivo final
 
-Transformar dados históricos do Campeonato Brasileiro em informações analíticas que permitam compreender padrões de desempenho e investigar a influência do mando de campo, da posse de bola e das finalizações nos resultados das partidas.
+O projeto tem como objetivo transformar dados históricos do Campeonato Brasileiro em informações relevantes para a compreensão dos padrões de desempenho das equipes, investigando como fatores como mando de campo, posse de bola e número de finalizações se relacionam com os resultados das partidas.
 
-O projeto busca apresentar conclusões fundamentadas nos dados, reconhecendo as limitações das bases utilizadas e evitando interpretar associações estatísticas como relações necessariamente causais.
+Por meio de técnicas de tratamento, exploração e análise de dados, busca-se identificar tendências, estabelecer comparações e apresentar conclusões fundamentadas em evidências estatísticas, respeitando as limitações das bases utilizadas e distinguindo relações de correlação e causalidade.
 
 ---
 
