@@ -119,10 +119,11 @@ Projeto-grupo10-futebol_Brasileiro/
 
 ### 1. Obter o repositório
 
-Clone o repositório:
+Clone o repositório e entre na pasta do projeto:
 
 ```bash
 git clone https://github.com/Kalleb12s/Projeto-grupo10-futebol_Brasileiro.git
+cd Projeto-grupo10-futebol_Brasileiro
 ```
 
 Ou faça o download dos arquivos diretamente pelo GitHub.
